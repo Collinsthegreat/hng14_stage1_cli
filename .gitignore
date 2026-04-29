@@ -1,0 +1,20 @@
+# Binaries
+*.exe
+/insighta
+
+# Exports
+*.csv
+
+# Dependencies
+vendor/
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+
+# OS Specific
+.DS_Store
